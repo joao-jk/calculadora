@@ -1,4 +1,2 @@
-# calculadora.
+# calculadora feita no senai.
 https://joao-jk.github.io/calculadora/
-
-    teste aula de git
